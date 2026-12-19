@@ -48,7 +48,7 @@ This foundation will help us move into the practical part of the course, where w
 
 ## Video
 
-YouTube video: `Coming soon`
+▶️ [Watch on YouTube](https://youtu.be/VyWxNA1daME)
 
 ---
 
