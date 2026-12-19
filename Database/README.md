@@ -26,6 +26,12 @@ An introduction to the core concepts behind databases, DBMS, relational and non-
 
 [View lesson materials](./01%20-%20Database%20Fundamentals)
 
+### 02 — Tables and Keys
+
+How tables, rows, and columns work, and how primary, foreign, and composite keys identify rows and connect tables. Ends with a first look at SQL and queries.
+
+[View lesson materials](./02%20-%20Tables%20and%20Keys)
+
 ---
 
 More lessons will be added as the playlist continues.
