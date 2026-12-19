@@ -44,7 +44,7 @@ This prepares us for the practical part of the course, where we'll install Postg
 
 ## Video
 
-YouTube video: https://youtu.be/qhl1iSft9q0
+▶️ [Watch on YouTube](https://youtu.be/qhl1iSft9q0)
 
 ---
 
